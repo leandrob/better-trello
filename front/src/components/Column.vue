@@ -15,6 +15,7 @@
         :list="column.cards"
         :scroll-sensitivity="200"
         :force-fallback="true"
+        :fallback-tolerance="10"
         :move="onCardMove"
         @end="onCardDrop"
       >

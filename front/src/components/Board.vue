@@ -22,6 +22,7 @@
         :list="board.columns"
         :scroll-sensitivity="200"
         :force-fallback="true"
+        :fallback-tolerance="10"
         @end="onColumnDrop"
       >
         <Column
