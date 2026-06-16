@@ -1,6 +1,6 @@
 <template>
   <v-card v-bind:key="card.title" @click="showDetails">
-    <v-card-text v-if="card.labels.length != 0">
+    <v-card-text v-if="card.labels && card.labels.length != 0">
         <v-row>
       <Label
         v-for="label in card.labels"

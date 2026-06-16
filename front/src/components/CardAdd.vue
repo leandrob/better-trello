@@ -95,8 +95,7 @@ export default {
                 .post(`/boards/${this.column.board_id}/columns/${this.column.id}/cards`, {title: cardTitle})
                 .then((res) => {
                   if (res.data) {
-                    console.log("Card added ", JSON.stringify(res.data), res.title)
-                    this.column.cards.push({id: res.data.id, title: res.data.title}); 
+                    this.column.cards.push(res.data);
                   }
                 });
             }
